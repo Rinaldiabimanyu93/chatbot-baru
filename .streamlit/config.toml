@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#2E86C1"           # Warna biru HelpBot
+backgroundColor = "#F0F8FF"        # Background putih kebiruan
+secondaryBackgroundColor = "#EBF5FB"  # Background sidebar
+textColor = "#262730"              # Warna teks
+font = "sans serif"                # Font yang digunakan

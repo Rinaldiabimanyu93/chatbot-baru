@@ -6,9 +6,9 @@ from langgraph.prebuilt import create_react_agent  # Untuk membuat ReAct agent
 from langchain_core.messages import HumanMessage, AIMessage  # Untuk pemformatan pesan
 
 # --- 1. Konfigurasi Halaman dan Judul ---
-st.set_page_config(page_title="AI Chatbot", page_icon="💬", layout="wide")
-st.title("💬 LangGraph ReAct Chatbot dengan Gemini Flash 2.5")
-st.caption("Interaksi lebih pintar dan cepat dengan Gemini dan LangGraph")
+st.set_page_config(page_title="HelpBot", page_icon="💬", layout="wide")
+st.title("🤖 HelpBot")
+st.write("Hi! Saya HelpBot, asisten AI Anda. Ada yang bisa saya bantu?")
 
 # --- 2. Sidebar untuk Pengaturan ---
 with st.sidebar:
